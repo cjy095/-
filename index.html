@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>할리갈리</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>할리갈리</h1>
+<div class="controls">
+<label>플레이어 수
+<select id="playerCount">
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4" selected>4</option>
+</select>
+</label>
+<button id="startBtn">시작</button>
+</div>
+</header>
+<main>
+  <section id="radial-board">
+    <div id="radial">
+      <div id="slot-0" class="slot"><div class="deck-back"></div><div class="card" id="card-0" style="display:none"></div><button class="flip" data-i="0">뒤집기</button></div>
+      <div id="slot-1" class="slot"><div class="deck-back"></div><div class="card" id="card-1" style="display:none"></div></div>
+      <div id="slot-2" class="slot"><div class="deck-back"></div><div class="card" id="card-2" style="display:none"></div></div>
+      <div id="slot-3" class="slot"><div class="deck-back"></div><div class="card" id="card-3" style="display:none"></div></div>
+      <button id="bellBtn" aria-label="벨"></button>
+      <div id="hud">
+        <span class="penalty">패널티: <span id="penaltySize">0</span></span>
+        <span class="turn">턴: <span id="turnLabel">-</span></span>
+        <span class="keymap">벨 키: Space</span>
+      </div>
+      <div class="message" id="message"></div>
+    </div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
